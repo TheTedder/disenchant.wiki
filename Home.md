@@ -1,0 +1,1 @@
+Welcome to the disenchant wiki! This wiki aims to be a complete reference for unrealscript packages. Join the [Harry Potter modding discord](https://discord.gg/DSWm7ds) for more help/info.
